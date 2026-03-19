@@ -58,10 +58,17 @@ const clearDisplay = () => {
 
 // ! 계산 기록 갱신 함수
 const updateHistory = (firstNumber, operator, secondNumber, result) => {
+  let sign;
+  switch (operator) {
+    case "+": sign = operator; break;
+    case "-": sign = operator; break;
+    case "*": sign = "\u00d7"; break; // 곱하기 기호 ✖️
+    case "/": sign = "\u00f7"; break; // 나누기 기호 ➗
+  }
   const historyList = document.getElementById("historyList");
   const newHistoryEl = document.createElement("li");
   newHistoryEl.classList.add("history");
-  newHistoryEl.textContent = `${firstNumber} ${operator} ${secondNumber} = ${result}`;
+  newHistoryEl.textContent = `${firstNumber} ${sign} ${secondNumber} = ${result}`;
   historyList.appendChild(newHistoryEl);
 }
 
