@@ -26,3 +26,12 @@ body {
 .result-alert {
   margin-top: 10px;
 }
+
+/* ! 도전과제 추가 */
+#historyList {
+  list-style: none;
+}
+.history {
+  margin-left: 8px;
+  margin-bottom: 5px;
+}
